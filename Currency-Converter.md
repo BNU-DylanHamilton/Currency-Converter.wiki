@@ -1,6 +1,7 @@
 # Task 3.1 ~ Currency Converter
 
 ## Program Implementation
+![image](https://user-images.githubusercontent.com/60743070/80771844-9dd55280-8b4c-11ea-9eda-718abbf27fbf.png)
 
 
 ## Software Testing
